@@ -54,6 +54,9 @@ class User(AbstractUser):
     phone_number = models.CharField(_('phone number'), max_length=20, blank=True, null=True)
     display_name = models.CharField(_('display name'), max_length=150, blank=True)
 
+    # Firebase-specific fields (for firebase-auth branch)
+    firebase_uid = models.CharField(_('firebase UID'), max_length=128, unique=True, null=True, blank=True)
+
     # Timestamps
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)

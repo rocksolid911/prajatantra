@@ -21,4 +21,10 @@ urlpatterns = [
 
     # API Endpoints
     path('api/auth/', include('accounts.urls')),
+
+    # Firebase Auth (for firebase-auth branch)
+    path('api/auth/firebase/', include('accounts.firebase_urls')),
+
+    # Notifications (for firebase-auth branch with FCM)
+    path('api/notifications/', include('notifications.urls')),
 ]
